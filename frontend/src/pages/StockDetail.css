@@ -1,0 +1,152 @@
+.stock-detail {
+  width: 100%;
+}
+
+.back-link {
+  display: inline-block;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.back-link:hover {
+  transform: translateX(-4px);
+}
+
+.detail-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.stock-info-card,
+.predictions-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.stock-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f3f4f6;
+}
+
+.stock-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.company-name {
+  color: #6b7280;
+}
+
+.big-change {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+}
+
+.big-change.positive {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.big-change.negative {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.price-section {
+  margin-bottom: 2rem;
+}
+
+.price-label {
+  color: #9ca3af;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.metric {
+  background: #f9fafb;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.metric-label {
+  color: #9ca3af;
+  font-size: 0.85rem;
+}
+
+.metric-value {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #1f2937;
+}
+
+.predictions-card h2 {
+  margin-bottom: 1rem;
+}
+
+.confidence-info {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.predictions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.prediction-item {
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.day-label {
+  font-weight: 600;
+}
+
+.predicted-price {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.confidence-score {
+  text-align: right;
+  color: #9ca3af;
+}
+
+@media (max-width: 1024px) {
+  .detail-container {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
